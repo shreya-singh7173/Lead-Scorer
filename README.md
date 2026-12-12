@@ -5,6 +5,8 @@ A web app that estimates how likely a lead is to enroll, built on a logistic reg
 **Live demo:** https://shreya-singh7173.github.io/Lead-Scorer/
 **Full research report (PDF):** [Research_report.pdf](Research_report.pdf)
 
+![Lead Scorer app](screenshot.png)
+
 ---
 
 ## Overview
@@ -175,10 +177,17 @@ Or use the live demo link at the top of this page.
 
 ## Repository Contents
 
+## Repository Contents
+
 | File | Description |
 |---|---|
 | `index.html` | The Lead Confidence Scorer web app |
-| `Research_Report.pdf` | Full report with methodology, analysis and results |
+| `Lead_score_analysis.ipynb` | Python notebook with data cleaning, analysis and model building |
+| `Research_report.pdf` | Full report with methodology, analysis and results |
+| `Power_BI_dashboard.pdf` | Power BI dashboard (PDF) |
+| `Power_BI_dashboard.png` | Power BI dashboard (image) |
+| `screenshot.png` | Screenshot of the web app |
+| `images/` | Charts used in the analysis |
 | `README.md` | Project documentation |
 
 ## Author
