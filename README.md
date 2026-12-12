@@ -3,6 +3,7 @@
 A web app that estimates how likely a lead is to enroll, built on a logistic regression model trained on historical lead data from an EdTech platform's LinkedIn outreach. Enter a lead's profile details and get a confidence score, a priority band and a ranking against other leads.
 
 **Live demo:** https://shreya-singh7173.github.io/Lead-Scorer/
+
 **Full research report (PDF):** [Research_report.pdf](Research_report.pdf)
 
 ![Lead Scorer app](screenshot.png)
@@ -92,8 +93,6 @@ Logistic Regression was chosen because it generalizes best, is stable across fol
 
 ## Charts
 
-## Charts
-
 ### Enrolment Factors
 ![Enrolment factors](images/Enrolment_Factors.png)
 
@@ -103,29 +102,11 @@ Logistic Regression was chosen because it generalizes best, is stable across fol
 ### Enrolment Rate by LinkedIn Connections
 ![LinkedIn connections](images/LinkedIn_Connections.png)
 
-### Connection Score
-![Connection score](images/Connection_Score.png)
-
-### Profile Completeness Score
-![Profile score](images/Profile_Score.png)
-
 ### Model Performance
 ![Model performance](images/Model_Performance.png)
 
-### Score Distribution
-![Score distribution](images/Score_Distribution.png)
-
 ### Score Groups
 ![Score groups](images/Score_Groups.png)
-
-### Registration Response
-![Registration response](images/Registration_Response.png)
-
-### Attendance Duration
-![Attendance duration](images/Attendance_Duration.png)
-
-### Feedback Score
-![Feedback score](images/Feedback_Score.png)
 
 ### Power BI Dashboard
 ![Power BI dashboard](Power_BI_dashboard.png)
@@ -184,8 +165,6 @@ Or use the live demo link at the top of this page.
 
 ## Repository Contents
 
-## Repository Contents
-
 | File | Description |
 |---|---|
 | `index.html` | The Lead Confidence Scorer web app |
@@ -200,4 +179,5 @@ Or use the live demo link at the top of this page.
 ## Author
 
 **Shreya Singh**
+
 [GitHub](https://github.com/shreya-singh7173)
