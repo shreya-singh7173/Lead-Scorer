@@ -92,6 +92,8 @@ Logistic Regression was chosen because it generalizes best, is stable across fol
 
 ## Charts
 
+## Charts
+
 ### Enrolment Factors
 ![Enrolment factors](images/Enrolment_Factors.png)
 
@@ -124,6 +126,11 @@ Logistic Regression was chosen because it generalizes best, is stable across fol
 
 ### Feedback Score
 ![Feedback score](images/Feedback_Score.png)
+
+### Power BI Dashboard
+![Power BI dashboard](Power_BI_dashboard.png)
+
+[View the full dashboard (PDF)](Power_BI_dashboard.pdf)
 
 ## Score Bands
 
