@@ -88,6 +88,41 @@ Logistic Regression was chosen because it generalizes best, is stable across fol
 - Data Engineer designation: 0.33
 - Full Stack Developer designation: 0.40
 
+## Charts
+
+### Enrolment Factors
+![Enrolment factors](images/Enrolment_Factors.png)
+
+### Enrolment Rate by Target Designation
+![Designation score](images/Designation_Score.png)
+
+### Enrolment Rate by LinkedIn Connections
+![LinkedIn connections](images/LinkedIn_Connections.png)
+
+### Connection Score
+![Connection score](images/Connection_Score.png)
+
+### Profile Completeness Score
+![Profile score](images/Profile_Score.png)
+
+### Model Performance
+![Model performance](images/Model_Performance.png)
+
+### Score Distribution
+![Score distribution](images/Score_Distribution.png)
+
+### Score Groups
+![Score groups](images/Score_Groups.png)
+
+### Registration Response
+![Registration response](images/Registration_Response.png)
+
+### Attendance Duration
+![Attendance duration](images/Attendance_Duration.png)
+
+### Feedback Score
+![Feedback score](images/Feedback_Score.png)
+
 ## Score Bands
 
 | Band | Score range | Leads | Enrolled | Actual enrolment rate |
