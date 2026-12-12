@@ -3,7 +3,7 @@
 A web app that estimates how likely a lead is to enroll, built on a logistic regression model trained on historical lead data from an EdTech platform's LinkedIn outreach. Enter a lead's profile details and get a confidence score, a priority band and a ranking against other leads.
 
 **Live demo:** https://shreya-singh7173.github.io/Lead-Scorer/
-**Full research report (PDF):** [Research_Report.pdf](Research_Report.pdf)
+**Full research report (PDF):** [Research_report.pdf](Research_report.pdf)
 
 ---
 
